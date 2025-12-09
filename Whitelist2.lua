@@ -57,7 +57,6 @@ local WhitelistData = {
     ["ixi362"] = {type = "Usuário ADM", expires = parseDateTime("05/01/2030 15:45")},
     ["jifhgiu"] = {type = "Usuário ADM", expires = parseDateTime("25/12/2030 20:00")},
     ["piloto158d"] = {type = "Usuário ADM", expires = parseDateTime("30/12/2030 14:20")},
-    ["rafaelgms7810396"] = {type = "Dono", expires = parseDateTime("25/12/2030 20:00")},
     ["ilu1_22"] = {type = "Usuário ADM", expires = parseDateTime("08/01/2030 10:30")},
     ["xmarcelo_27262"] = {type = "Usuário ADM", expires = parseDateTime("12/01/2030 16:15")},
     ["ryansididd"] = {type = "Usuário ADM", expires = parseDateTime("03/01/2030 09:00")},

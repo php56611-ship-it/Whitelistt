@@ -44,7 +44,6 @@ local WhitelistData = {
     ["torajuiorsudud7"] = {type = "Staff", expires = nil}, -- Permanente
     ["thebest09520"] = {type = "Dono", expires = nil}, -- Permanente
     ["miuuq_333"] = {type = "Usuário ADM", expires = nil}, -- Permanente
-    ["eusouumbacome"] = {type = "Usuário ADM", expires = nil}, -- Permanente
     ["ryehd52835"] = {type = "Usuário ADM", expires = parseDateTime("15/01/2026 23:59")},
     ["pelotocino_x80"] = {type = "Usuário ADM", expires = parseDateTime("14/11/2025 23:59")},
     ["camirurge"] = {type = "Usuário ADM", expires = parseDateTime("06/12/2025 14:00")},

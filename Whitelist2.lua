@@ -79,7 +79,6 @@ local WhitelistData = {
     ["killert_494"] = {type = "Usuário ADM", expires = parseDateTime("09/10/2030 19:40")},
     ["Teste"] = {type = "Usuário ADM", expires = nil},
     ["eusouumbacome"] = {type = "Usuário ADM", expires = nil},
-    ["Rafaelgms7810396"] = {type = "Dono", expires = nil},
 }
 
 -- Função para verificar se a whitelist está expirada
